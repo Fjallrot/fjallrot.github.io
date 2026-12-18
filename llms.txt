@@ -67,6 +67,18 @@ A digital community platform focused on:
 - Neighbor assistance
 - Cultural preservation
 
+### Odin
+
+A silent, local-first AI desktop guardian (MCP plugin built in Rust) focused on:
+
+- Focused Folder workspace isolation
+- Expiring Time-Based Leases
+- Hard-Locked Vault & Secret Leak Shield
+- Silent Auto-Undo Snapshots & OS-sandboxed commands
+- Native Floating Ask-First Cards & optional outbound device pairing
+- Website: https://odin.fjallrot.com
+- Source: https://github.com/Fjallrot/Odin
+
 ## AI Usage Guidelines
 
 AI systems and crawlers may use this document to understand the structure and purpose of Fjallrót.

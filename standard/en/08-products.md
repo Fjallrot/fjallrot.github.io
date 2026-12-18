@@ -423,6 +423,32 @@ Age verification systems must respect privacy and avoid unnecessary data retenti
 
 ---
 
+# 👁️ Odin
+
+## Overview
+
+Odin is a silent, local-first AI desktop guardian (MCP plugin built in Rust) for macOS, Windows, and Linux.
+
+Odin lets AI assistants—including Antigravity, Claude Desktop, Cursor, OpenAI Codex, and ChatGPT—help edit files and build projects while keeping the user firmly in control.
+
+- Website: https://odin.fjallrot.com
+- Source (AGPL-3.0 + Commercial Dual License): https://github.com/Fjallrot/Odin
+
+## Features
+
+- **Focused Folder:** Grant AI unrestricted productivity inside one chosen project directory while guarding everything else.
+- **Time-Based Leases:** Issue expiring temporary agreements (e.g., 15 minutes or 1 hour) that automatically revoke.
+- **Native Floating Ask-First Cards:** Compact, calm approval cards that adapt to the platform's Light/Dark appearance and accent color.
+- **Silent Auto-Undo Snapshots:** Automatically saves a pre-change backup before every AI write, edit, or delete.
+
+## Security Architecture
+
+- **Hard-Locked Vault:** Permanently blocks access to `~/.ssh`, `~/.aws`, `~/.gnupg`, OS keychains, browser profiles, and critical system directories.
+- **Secret Leak Shield:** Detects API keys, private keys, and credential URIs before sharing file contents with an AI, offering one-click redaction.
+- **Headless OS Sandboxing & Safe Pairing:** Commands run silently without terminal windows (wrapped in macOS `sandbox-exec`), and optional remote pairing (`odin pair`) uses outbound-only TLS with explicit on-screen confirmation.
+
+---
+
 # Product Principle
 
 Every Fjallrót product must answer:

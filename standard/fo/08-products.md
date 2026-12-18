@@ -328,6 +328,32 @@ Aldursmeting skal gerast við:
 
 ---
 
+# 👁️ Odin
+
+## Yvirlit
+
+Odin er ein kvirrur, lokalur AI-trygdarverji (MCP-plugin bygt í Rust) til macOS, Windows og Linux.
+
+Odin letur AI-hjálparar sum Antigravity, Claude Desktop, Cursor, OpenAI Codex og ChatGPT hjálpa við fílum og verkætlanum, meðan brúkarin altíð hevur fulla stýring.
+
+- Heimasíða: https://odin.fjallrot.com
+- Keldukota (AGPL-3.0 + vinnuligt loyvi): https://github.com/Fjallrot/Odin
+
+## Høvuðsfunktiónir
+
+- **Fókuserað Mappa:** Gev AI fríar ræsur inni í einari valdari verkætlanarmappu uttan óneyðug órógv.
+- **Tíðaravmarkaðar avtalur (Leases):** Gev fyribils atgongd (t.d. 15 minuttir ella 1 tíma), ið sjálvvirkandi gongur út.
+- **Løtt spyr-fyrst kort:** Smá, kvirr kort í horninum á skíggjanum, ið fylgja ljósa/myrka tema og litinum á stýriskipanini.
+- **Sjálvvirkandi angra (Auto-Undo):** Goymir trygdaravrit frammanundan hvørjari broyting ella striking.
+
+## Trygdararkitektur
+
+- **Hard-Locked Vault:** Sperrar altíð atgongd til viðkvæmar mappur sum `~/.ssh`, `~/.aws`, lyklaringar, kagaradáta og skipanarmappur.
+- **Secret Leak Shield:** Kennir aftur API-lyklar, privatar lyklar og loyniorð áðrenn fílur verða deildar við AI.
+- **OS-sandbox og trygg paring:** Stýriboð koyra kvirr uttan terminalvindeygu, og fjarparing (`odin pair`) brúkar útgongandi TLS uttan opnar portur og krevur góðkenning á tínum skíggja.
+
+---
+
 # Produkt-reglan
 
 Øll Fjallrót-vørur skulu svara hesum spurningi:

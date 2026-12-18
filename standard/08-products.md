@@ -400,6 +400,32 @@ Ingen løsning kan garantere fuldstændig blokering af alle bots, men målet er 
 
 ---
 
+# 👁️ Odin
+
+## Oversigt
+
+Odin er en lydløs, lokal AI-sikkerhedsvogter (MCP-plugin bygget i Rust) til macOS, Windows og Linux.
+
+Odin gør det muligt for AI-assistenter som Antigravity, Claude Desktop, Cursor, OpenAI Codex og ChatGPT at hjælpe med filer og projekter uden at gå på kompromis med brugerens kontrol og privatliv.
+
+- Hjemmeside: https://odin.fjallrot.com
+- Kildekode (AGPL-3.0 + kommerciel licens): https://github.com/Fjallrot/Odin
+
+## Funktioner
+
+- **Fokuseret Mappe:** Giv AI fuld arbejdsro i én valgt projektmappe uden unødige afbrydelser.
+- **Tidsbegrænsede aftaler (Leases):** Giv midlertidig adgang (f.eks. 15 minutter eller 1 time), som automatisk udløber.
+- **Diskrete spørg-først kort:** Små, rolige kort i skærmens hjørne, der tilpasser sig styresystemets lys/mørk-tema og accentfarve.
+- **Automatisk fortrydelse (Auto-Undo):** Gemmer lydløst en sikkerhedskopi før hver ændring eller sletning.
+
+## Sikkerhedsarkitektur
+
+- **Hard-Locked Vault:** Blokerer altid adgang til følsomme mapper som `~/.ssh`, `~/.aws`, nøgleringe, browserdata og systemmapper.
+- **Secret Leak Shield:** Registrerer API-nøgler, private nøgler og adgangskoder før deling med AI og giver mulighed for automatisk redaktion.
+- **OS-sandbox og sikker parring:** Baggrundskommandoer kører lydløst uden synlige terminalvinduer, og fjernparring (`odin pair`) bruger udgående TLS uden åbne porte samt eksplicit godkendelse på brugerens skærm.
+
+---
+
 # Produktprincip
 
 Alle Fjallrót-produkter skal kunne besvare:
