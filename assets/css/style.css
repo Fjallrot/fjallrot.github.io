@@ -447,19 +447,65 @@ header.header-scrolled {
     justify-content: center;
 }
 
+.hero-purpose {
+    margin-top: 2.25rem;
+    font-size: .95rem;
+    color: var(--text-muted);
+    letter-spacing: .01em;
+}
+
 
 /* ==========================================
-   CARDS
+   SECTIONS & CARDS
 ========================================== */
 
+.content-section {
+    padding: 5rem 0;
+}
+
+.products-section {
+    padding-top: 2rem;
+    padding-bottom: 6rem;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 3rem;
+}
+
+.section-heading h2 {
+    font-size: 2.25rem;
+    margin-bottom: .85rem;
+}
+
+.section-heading p {
+    font-size: 1.05rem;
+    color: var(--text-secondary);
+}
+
+.grid,
 .card-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 2rem;
-    margin-top: 3rem;
+    margin-top: 2rem;
+}
+
+.products-section .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 768px) {
+    .products-section .grid {
+        grid-template-columns: 1fr;
+    }
 }
 
 .card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
     background: var(--bg-card);
     border: 1px solid var(--border-glass);
     border-radius: 16px;
@@ -475,13 +521,45 @@ header.header-scrolled {
     background: var(--bg-card-hover);
 }
 
+.card-icon {
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 14px;
+    margin-bottom: 1.25rem;
+    background: rgba(20, 241, 217, 0.10);
+    border: 1px solid rgba(20, 241, 217, 0.18);
+    font-size: 1.5rem;
+}
+
 .card h3 {
-    margin-bottom: 1rem;
+    margin-bottom: .85rem;
     font-size: 1.35rem;
 }
 
 .card p {
     color: var(--text-secondary);
+}
+
+.card-link {
+    display: inline-flex;
+    align-items: center;
+    gap: .5rem;
+    margin-top: auto;
+    padding-top: 1.5rem;
+    font-weight: 600;
+    font-size: .95rem;
+    color: var(--accent-teal);
+}
+
+.card-link svg {
+    transition: transform .2s ease;
+}
+
+.card-link:hover svg {
+    transform: translateX(4px);
 }
 
 

@@ -7,12 +7,15 @@ const translations = {
         nav_standards: "Standarder",
         nav_privacy: "Privatliv",
         nav_terms: "Betingelser",
+        nav_security: "Sikkerhed",
 
 
         // Hero Section
         hero_title: "Fremtidens teknologi er enkel og respektfuld",
 
-        hero_subtitle: "Fjallrót er ikke bare en softwarevirksomhed. Vi er en bevægelse mod datakapitalisme. Vi bygger applikationer, der løser virkelige problemer, beskytter dine data med stærk kryptering og reducerer dit digitale stress.",
+        hero_subtitle: "Fjallrót bygger software, der løser virkelige problemer uden at gøre brugerens oplysninger til en forretning. Vores mål er at skabe pålidelige produkter med stærk databeskyttelse, gennemsigtige principper og en rolig brugeroplevelse.",
+
+        hero_purpose: "Fjallrót bygger software, som mennesker kan stole på og føle sig trygge ved at bruge.",
 
         btn_read_standards: "Læs vores standarder",
 
@@ -20,30 +23,30 @@ const translations = {
 
 
         // Constitution
-        const_title: "Vores DNA: Konstitutionen",
+        const_title: "Vores fundament",
 
-        const_subtitle: "Fjallrót er bygget på ufravigelige regler, der garanterer, at vi altid sætter mennesket før profitten.",
+        const_subtitle: "Fjallrót bygger på klare principper, der hjælper os med at prioritere mennesker, ansvarlighed og langsigtet tillid.",
 
 
         card_user_title: "Brugeren er aldrig produktet",
 
-        card_user_text: "Vi sælger ikke din data og har ingen reklamer. Vores forretning er gennemsigtig og bygget på direkte værdi.",
+        card_user_text: "Vi sælger ikke brugeroplysninger og bygger ikke vores forretning på reklamer eller skjult profilering. Vores produkter skal skabe direkte og forståelig værdi.",
 
 
-        card_sec_title: "Kryptering som standard",
+        card_sec_title: "Databeskyttelse som standard",
 
-        card_sec_text: "Vi opbevarer intet uden at sikre det. Hvis vi gemmer dine oplysninger, beskytter vi dem med stærke kryptografiske standarder.",
+        card_sec_text: "Når vi opbevarer brugerdata, beskytter vi dem med velafprøvet kryptering, passende adgangskontrol og sikre udviklings- og driftsprocedurer.",
 
 
-        card_stress_title: "Reducerer stress",
+        card_stress_title: "Teknologi skal reducere stress",
 
-        card_stress_text: "Ingen manipulerende loops eller konstante notifikationer. Vores applikationer er rolige, hurtige og behagelige at bruge.",
+        card_stress_text: "Vi undgår manipulerende design, unødvendige afbrydelser og konstante notifikationer. Produkterne skal føles rolige, hurtige og behagelige at bruge.",
 
 
         // Products
         prod_title: "Vores applikationer",
 
-        prod_subtitle: "Hvert af vores produkter bygges ud fra den samme strenge standard. Ingen undtagelser.",
+        prod_subtitle: "Hvert produkt udvikles efter de samme principper om pålidelighed, sikkerhed, privatliv og enkelhed.",
 
 
         card_recipe_desc: "En digital fæstning til dine madopskrifter. AES-256 krypteret database (SQLCipher), stemmestyring i køkkenet og 100% lokal databehandling.",
@@ -67,6 +70,8 @@ const translations = {
 
         // Footer
         footer_tagline: "Bygget på principper om tillid, privatliv og kvalitet.",
+        footer_disclaimer: "Ansvarsbegrænsning",
+        footer_ai_index: "AI-indeks",
 
         footer_copy: "© 2026 Fjallrót. Alle rettigheder forbeholdes.",
 
@@ -89,13 +94,16 @@ const translations = {
         nav_standards: "Standards",
         nav_privacy: "Privacy",
         nav_terms: "Terms",
+        nav_security: "Security",
 
 
         // Hero
         hero_title: "The technology of the future is simple and respectful",
 
 
-        hero_subtitle: "Fjallrót is not just a software company. We are building an alternative to data exploitation. We create applications that solve real problems, protect your data with strong encryption, and reduce digital stress.",
+        hero_subtitle: "Fjallrót builds software that solves real problems without turning user information into a business. Our goal is reliable products with strong data protection, transparent principles, and a calm user experience.",
+
+        hero_purpose: "Fjallrót builds software that people can trust and feel safe using.",
 
 
         btn_read_standards: "Read our standards",
@@ -151,6 +159,8 @@ const translations = {
 
         // Footer
         footer_tagline: "Built on principles of trust, privacy, and quality.",
+        footer_disclaimer: "Disclaimer",
+        footer_ai_index: "AI Index",
 
         footer_copy: "© 2026 Fjallrót. All rights reserved.",
 
@@ -177,12 +187,16 @@ const translations = {
 
         nav_terms: "Treytir",
 
+        nav_security: "Trygd",
+
 
         // Hero
         hero_title: "Framtíðar tøkni er einføld og virðingarmikil",
 
 
-        hero_subtitle: "Fjallrót er ikki bara ein ritbúnaðarfyritøka. Vit byggja forrit, ið loysa veruligar trupulleikar, verja tíni dáta við sterkari kryptering og minka um talgilda strongd.",
+        hero_subtitle: "Fjallrót byggir ritbúnað, ið loysir veruligar trupulleikar uttan at gera upplýsingar hjá brúkaranum til eina vøru. Okkara mál er álítandi forrit við sterkari dátuvernd, gjøgnumskygdum reglum og eini kvirrari brúkarauppliving.",
+
+        hero_purpose: "Fjallrót byggir ritbúnað, sum fólk kunnu líta á og kenna seg trygg við at brúka.",
 
 
         btn_read_standards: "Les okkara standardir",
@@ -243,7 +257,8 @@ const translations = {
 
         // Footer
         footer_tagline: "Bygt á grundreglur um álit, privatlív og góðsku.",
-
+        footer_disclaimer: "Ábyrgdarfráskriving",
+        footer_ai_index: "AI-yvirlitið",
 
         footer_copy: "© 2026 Fjallrót. Øll rættindi fyrivarð.",
 

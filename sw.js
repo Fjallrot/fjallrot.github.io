@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fjallrot-v30';
+const CACHE_NAME = 'fjallrot-v31';
 
 const ASSETS_TO_CACHE = [
     '/',
@@ -72,7 +72,11 @@ self.addEventListener('fetch', event => {
         return;
     }
 
-    if (url.pathname.endsWith('.md')) {
+    if (
+        url.pathname.endsWith('.md') ||
+        url.pathname.endsWith('.css') ||
+        url.pathname.endsWith('.js')
+    ) {
         event.respondWith(networkFirst(event.request, url.pathname));
         return;
     }
