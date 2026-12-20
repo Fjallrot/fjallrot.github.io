@@ -46,7 +46,7 @@
                     <li><a href="standard.html" data-i18n="nav_standards">Standards</a></li>
                     <li><a href="privacy.html" class="active" aria-current="page" data-i18n="nav_privacy">Privacy</a></li>
                     <li><a href="terms.html" data-i18n="nav_terms">Terms</a></li>
-                    <li><a href="security.html">Security</a></li>
+                    <li><a href="security.html" data-i18n="nav_security">Security</a></li>
                 </ul>
             </nav>
         </div>
@@ -56,7 +56,7 @@
         <article class="markdown-body">
             <h1>Privacy Policy — Fjallrót</h1>
 
-            <p class="last-updated">Last updated: 4 November 2026</p>
+            <p class="last-updated">Last updated: 20 December 2026</p>
 
             <p><strong>Website:</strong> https://fjallrot.com</p>
             <p><strong>Privacy contact:</strong> <a href="mailto:contact@fjallrot.com">contact@fjallrot.com</a></p>
@@ -71,11 +71,9 @@
             <h2>2. Data Controller</h2>
             <p>The data controller responsible for personal information processed through this website is:</p>
             <p><strong>Business:</strong> Fjallrót</p>
-            <p><strong>Registered legal name:</strong> [VERIFY: Exact registered business name]</p>
-            <p><strong>Business registration number:</strong> [VERIFY: Registration number, if applicable]</p>
-            <p><strong>Registered address:</strong> [VERIFY: Business address suitable for publication]</p>
-            <p><strong>Location:</strong> Faroe Islands</p>
-            <p><strong>Email:</strong> <a href="mailto:contact@fjallrot.com">contact@fjallrot.com</a></p>
+            <p><strong>Jurisdiction:</strong> Faroe Islands</p>
+            <p><strong>Privacy &amp; general contact:</strong> <a href="mailto:contact@fjallrot.com">contact@fjallrot.com</a></p>
+            <p><strong>Security contact:</strong> <a href="mailto:security@fjallrot.com">security@fjallrot.com</a></p>
 
             <h2>3. Information We Process</h2>
             <h3>3.1 Information You Provide</h3>
@@ -90,45 +88,49 @@
             <p>Please avoid sending sensitive personal information unless it is necessary for your request.</p>
 
             <h3>3.2 Technical and Security Information</h3>
-            <p>When you visit our website, our hosting and security providers may process technical information necessary to deliver and protect the website. Depending on the provider's configuration, this may include IP addresses, request timestamps, browser information, requested resources, and security-related events.</p>
-            <p><strong>[VERIFY: Actual Cloudflare logging, retention, and security configuration.]</strong></p>
+            <p>When you visit our website, our hosting and edge-security provider (Cloudflare) processes transient technical information necessary to deliver pages and protect against abuse, including IP addresses, request timestamps, requested paths, and security events. Fjallrót does not build user profiles from server logs.</p>
 
             <h3>3.3 Website Analytics</h3>
-            <p>Fjallrót uses Cloudflare Web Analytics to understand general website usage and performance. Cloudflare describes this service as privacy-focused and designed without tracking individual visitors across websites. We use available analytics information to assess website performance and improve the visitor experience.</p>
-            <p><strong>[VERIFY: Whether Cloudflare Web Analytics is the only analytics service enabled, whether additional analytics or bot-management features process personal data, and whether any custom tracking is present.]</strong></p>
+            <p>Fjallrót uses privacy-focused, cookie-free Cloudflare Web Analytics to understand aggregate website performance and page views. We do not use advertising networks, third-party behavioral trackers, or cross-site tracking scripts.</p>
+
+            <h3>3.4 Odin Desktop Guardian &amp; Optional Relay</h3>
+            <p>Odin runs 100% locally on your computer by default with zero telemetry, no user accounts, and no analytics. If you opt in to remote pairing (for ChatGPT, Odin Phone Remote, or multi-device linking via <code>odin-relay.fjallrot.com</code>), the relay forwards requests in memory over TLS and stores only SHA-256 hashes of pairing tokens and short-lived 2-minute pairing codes — never your files, prompts, diffs, or command outputs. Phone Remote and device-to-device traffic is additionally End-to-End Encrypted (ECDH P-256 + HKDF-SHA-256 + AES-256-GCM) so the relay cannot inspect payloads.</p>
 
             <h2>4. Purposes and Legal Basis</h2>
-            <p>We process personal information only where we have an appropriate legal basis under applicable data-protection legislation. Our purposes may include:</p>
+            <p>We process personal information only where we have an appropriate legal basis under the Faroese Data Protection Act (Dátuverndarlógin) and equivalent data-protection principles:</p>
             <ul>
-                <li>Delivering and maintaining the website.</li>
-                <li>Protecting website infrastructure against abuse and security threats.</li>
-                <li>Responding to inquiries and support requests.</li>
-                <li>Understanding website performance.</li>
-                <li>Meeting applicable legal obligations.</li>
+                <li><strong>Legitimate interests:</strong> Delivering and securing the website, preventing abuse and rate-limiting attacks, and understanding aggregate site performance.</li>
+                <li><strong>Contract / pre-contractual steps:</strong> Responding to direct email inquiries, support requests, and commercial licensing discussions you initiate.</li>
+                <li><strong>Legal obligation:</strong> Complying with applicable statutory duties where required.</li>
             </ul>
-            <p>Depending on the activity, processing may be based on legitimate interests, compliance with legal obligations, consent where required, or steps necessary to respond to a request concerning a service or contract.</p>
-            <p><strong>[VERIFY: Document the actual legal basis for each processing activity, including analytics and security logging.]</strong></p>
 
             <h2>5. Cookies and Local Storage</h2>
-            <p>We aim to minimize the use of cookies and similar tracking technologies. Cloudflare Web Analytics is designed to operate without using cookies for individual visitor tracking. However, other website infrastructure or security features may use cookies or related browser-storage mechanisms.</p>
-            <p><strong>[VERIFY: Complete cookie and local-storage inventory, including Cloudflare security features, service-worker caches, and language preferences.]</strong></p>
-            <p>If optional technologies requiring consent are introduced, we will provide the necessary information and choices before using them.</p>
+            <p>Fjallrót does not set advertising or cross-site tracking cookies. Our website uses minimal browser storage strictly for functionality:</p>
+            <ul>
+                <li><strong>Language preference (<code>localStorage</code>):</strong> Remembers your chosen interface language (DA / EN / FO).</li>
+                <li><strong>Offline cache (Service Worker):</strong> Caches static pages and documentation so the site loads reliably.</li>
+                <li><strong>Odin Phone Remote (<code>localStorage</code>, opt-in):</strong> If you pair your phone on <code>odin-relay.fjallrot.com</code>, your device token and End-to-End Encryption key are stored locally on your phone only.</li>
+            </ul>
+            <p>If optional features requiring consent are ever introduced, we will provide clear information and choice beforehand.</p>
 
             <h2>6. Service Providers</h2>
-            <p>Fjallrót uses external service providers to operate its website and communications.</p>
+            <p>Fjallrót uses a minimal set of vetted infrastructure providers to operate its website and communications:</p>
             <h3>Cloudflare</h3>
-            <p>Cloudflare provides website infrastructure and may provide content delivery, security, and website analytics services. Information may be processed by Cloudflare according to the services enabled and applicable contractual arrangements.</p>
+            <p>Cloudflare provides DNS, static hosting, edge security, cookie-free Web Analytics, and the optional Odin Workers relay. We do not sell visitor data to advertisers or data brokers.</p>
             <h3>Proton Mail</h3>
-            <p>Fjallrót uses Proton Mail for business email communications. When you email us, relevant message content and email metadata may be processed through Proton's email infrastructure and other email systems involved in delivery. We do not sell your contact information to advertisers.</p>
-            <p><strong>[VERIFY: Complete provider inventory, applicable processing agreements, and whether additional services receive visitor information.]</strong></p>
+            <p>Fjallrót uses Proton Mail for business email communications. When you email us, your message content and delivery metadata are processed through Proton's encrypted email infrastructure so we can reply to you.</p>
 
             <h2>7. International Data Transfers</h2>
-            <p>Some service providers may process information outside the Faroe Islands. Where international transfers of personal information occur, Fjallrót will assess the applicable legal requirements and use appropriate safeguards where required.</p>
-            <p><strong>[VERIFY: Relevant processing locations, transfer mechanisms, and provider agreements.]</strong></p>
+            <p>Cloudflare operates a global edge network and Proton Mail operates primarily in Switzerland (recognized as providing an adequate level of data protection). Where data is processed outside the Faroe Islands, Fjallrót relies on providers offering strong contractual and technical safeguards.</p>
 
             <h2>8. Data Retention</h2>
-            <p>We retain personal information only for as long as reasonably necessary for the purposes for which it is processed, subject to applicable legal obligations. Contact correspondence may be retained while an inquiry is being handled and for an appropriate period afterward. Technical and security information may be retained according to operational requirements and provider configurations.</p>
-            <p><strong>[VERIFY: Establish specific retention periods or objective deletion criteria for correspondence, security records, and other information.]</strong></p>
+            <p>We retain personal information only for as long as necessary for its stated purpose:</p>
+            <ul>
+                <li><strong>Email correspondence:</strong> Retained while your inquiry or licensing request is active and deleted when no longer needed, unless retention is required by law.</li>
+                <li><strong>Odin relay pairing codes:</strong> Single-use and automatically expire after 2 minutes.</li>
+                <li><strong>Odin paired client hashes:</strong> Retained only until you click <em>Unpair</em> in Odin's Menu Bar (or run <code>odin unpair --all</code>), which deletes them immediately.</li>
+                <li><strong>Edge security logs:</strong> Automatically rotated by Cloudflare on short operational windows.</li>
+            </ul>
 
             <h2>9. Information Security</h2>
             <p>Fjallrót takes reasonable technical and organizational measures to protect personal information against unauthorized access, disclosure, alteration, and loss. These measures may include encrypted communications, access controls, software updates, and security monitoring. No method of internet transmission or electronic storage can be guaranteed to be completely secure.</p>
@@ -187,9 +189,9 @@
                     <li><a href="standard.html" data-i18n="nav_standards">Standards</a></li>
                     <li><a href="privacy.html" data-i18n="nav_privacy">Privacy</a></li>
                     <li><a href="terms.html" data-i18n="nav_terms">Terms</a></li>
-                    <li><a href="legal/disclaimer.html">Disclaimer</a></li>
-                    <li><a href="security.html">Security</a></li>
-                    <li><a href="llms.txt">AI index</a></li>
+                    <li><a href="legal/disclaimer.html" data-i18n="footer_disclaimer">Disclaimer</a></li>
+                    <li><a href="security.html" data-i18n="nav_security">Security</a></li>
+                    <li><a href="llms.txt" data-i18n="footer_ai_index">AI index</a></li>
                 </ul>
             </nav>
 

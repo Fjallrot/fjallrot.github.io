@@ -58,7 +58,10 @@ const translations = {
         card_neighborhood_desc: "Det digitale nabolag, der genskaber bygdens tryghed. Sikret med hardware-ID låse, vouching (digitale håndtryk) og geofencing.",
 
 
-        card_odin_desc: "En lydløs AI-sikkerhedsvogter i Rust. Beskytter dine filer med Fokuseret Mappe, tidsbegrænsede aftaler, Secret Leak Shield, automatisk fortrydelse og diskrete spørg-først kort.",
+        card_odin_desc: "En lydløs AI-sikkerhedsvogter i Rust. Beskytter dine filer med Fokuseret Mappe, tidsbegrænsede aftaler, Secret Leak Shield, automatisk fortrydelse samt ende-til-ende-krypteret fjernstyring på mobil og tværs af enheder.",
+
+        badge_live: "Live · Open Source",
+        badge_dev: "Under udvikling",
 
 
         card_read_more: "Læs mere",
@@ -147,7 +150,10 @@ const translations = {
         card_neighborhood_desc: "The digital neighborhood that recreates the trust of the small village. Secured with hardware-ID locks, vouching, and geofencing.",
 
 
-        card_odin_desc: "A silent AI desktop guardian built in Rust. Protects your files with a Focused Folder, Time-Based Leases, Secret Leak Shield, Auto-Undo, and native Floating Ask-First Cards.",
+        card_odin_desc: "A silent AI desktop guardian built in Rust. Protects your files with a Focused Folder, Time-Based Leases, Secret Leak Shield, Auto-Undo, and End-to-End Encrypted Phone Remote & multi-device linking.",
+
+        badge_live: "Live · Open Source",
+        badge_dev: "In Development",
 
 
         card_read_more: "Read more",
@@ -245,7 +251,10 @@ const translations = {
         card_neighborhood_desc: "Talgilda grannalagið, ið endurskapar trygdina úr bygdini. Tryggjað við hardware-ID læsing, vouching og geofencing.",
 
 
-        card_odin_desc: "Ein kvirrur AI-trygdarverji bygdur í Rust. Verjir tínar fílur við Fókuseraðari Mappu, tíðaravmarkaðum avtalum, loyndarmálsvernd, sjálvvirkandi angra og løttum spyr-fyrst kortum.",
+        card_odin_desc: "Ein kvirrur AI-trygdarverji bygdur í Rust. Verjir tínar fílur við Fókuseraðari Mappu, tíðaravmarkaðum avtalum, loyndarmálsvernd, sjálvvirkandi angra og enda-til-enda krypteraðari fjarstýring á fartelefon og millum teldur.",
+
+        badge_live: "Tøkt · Open Source",
+        badge_dev: "Í menning",
 
 
         card_read_more: "Les meira",

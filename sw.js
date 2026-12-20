@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fjallrot-v31';
+const CACHE_NAME = 'fjallrot-v32';
 
 const ASSETS_TO_CACHE = [
     '/',
@@ -16,6 +16,8 @@ const ASSETS_TO_CACHE = [
     '/assets/js/standard.js',
     '/assets/js/translations.js',
     '/assets/images/logo6-1.svg',
+    '/assets/images/odin-logo.svg',
+    '/assets/images/og-image.png',
     '/standard/00-constitution.md',
     '/standard/01-philosophy.md',
     '/standard/02-brand.md',
