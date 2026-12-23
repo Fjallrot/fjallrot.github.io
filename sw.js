@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fjallrot-v32';
+const CACHE_NAME = 'fjallrot-v33';
 
 const ASSETS_TO_CACHE = [
     '/',

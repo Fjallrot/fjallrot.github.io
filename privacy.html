@@ -94,7 +94,8 @@
             <p>Fjallrót uses privacy-focused, cookie-free Cloudflare Web Analytics to understand aggregate website performance and page views. We do not use advertising networks, third-party behavioral trackers, or cross-site tracking scripts.</p>
 
             <h3>3.4 Odin Desktop Guardian &amp; Optional Relay</h3>
-            <p>Odin runs 100% locally on your computer by default with zero telemetry, no user accounts, and no analytics. If you opt in to remote pairing (for ChatGPT, Odin Phone Remote, or multi-device linking via <code>odin-relay.fjallrot.com</code>), the relay forwards requests in memory over TLS and stores only SHA-256 hashes of pairing tokens and short-lived 2-minute pairing codes — never your files, prompts, diffs, or command outputs. Phone Remote and device-to-device traffic is additionally End-to-End Encrypted (ECDH P-256 + HKDF-SHA-256 + AES-256-GCM) so the relay cannot inspect payloads.</p>
+            <p>Odin runs locally on your computer by default with zero telemetry, no user accounts, and no analytics. If you opt in to remote pairing (for ChatGPT, Odin Phone Remote, or multi-device linking via <code>odin-relay.fjallrot.com</code>), the relay forwards requests over TLS and processes device and client identifiers, client names, pairing codes, SHA-256 token hashes, and metadata needed to establish or authorize a connection. The OAuth flow also stores dynamic client registration details (such as client name and redirect URIs) and short-lived authorization records that temporarily hold the issued access token until consumed. Phone Remote and device-to-device traffic is additionally End-to-End Encrypted (ECDH P-256 + HKDF-SHA-256 + AES-256-GCM) so the relay cannot inspect payloads. The relay forwards file and command data in transit and does not retain file contents, diffs, prompts, or command outputs as stored history.</p>
+            <p>To prevent pairing abuse, the relay processes client IP addresses and request timestamps in short sliding rate-limit windows; rate-limit keys are stored only as SHA-256 hashes rather than raw IP addresses.</p>
 
             <h2>4. Purposes and Legal Basis</h2>
             <p>We process personal information only where we have an appropriate legal basis under the Faroese Data Protection Act (Dátuverndarlógin) and equivalent data-protection principles:</p>
@@ -127,8 +128,9 @@
             <p>We retain personal information only for as long as necessary for its stated purpose:</p>
             <ul>
                 <li><strong>Email correspondence:</strong> Retained while your inquiry or licensing request is active and deleted when no longer needed, unless retention is required by law.</li>
-                <li><strong>Odin relay pairing codes:</strong> Single-use and automatically expire after 2 minutes.</li>
-                <li><strong>Odin paired client hashes:</strong> Retained only until you click <em>Unpair</em> in Odin's Menu Bar (or run <code>odin unpair --all</code>), which deletes them immediately.</li>
+                <li><strong>Odin pairing codes:</strong> Single-use and valid for 2 minutes; deleted immediately when consumed, or automatically purged by a background cleanup sweep within roughly 5 minutes of expiry.</li>
+                <li><strong>Odin paired-client records:</strong> Client identifiers, names, and SHA-256 token hashes are retained until the relay processes an unpair request (via Odin's Menu Bar, Phone Remote, or <code>odin unpair --all</code>), which removes them immediately.</li>
+                <li><strong>Odin OAuth &amp; abuse-prevention records:</strong> OAuth authorization codes are valid for 5 minutes and deleted immediately when exchanged (unused expired records are automatically purged within roughly 5 minutes of expiry); hashed rate-limit windows are purged within roughly 5 minutes once inactive; dynamic OAuth client registration records are purged after 30 days.</li>
                 <li><strong>Edge security logs:</strong> Automatically rotated by Cloudflare on short operational windows.</li>
             </ul>
 
